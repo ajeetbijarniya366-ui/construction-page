@@ -1,0 +1,421 @@
+.con{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+   padding: 20px 40px ;
+    position: fixed;
+    top: 0;
+    background-color: rgb(239, 237, 237);
+
+}
+.ting{
+    font-size: 40px;
+    font-weight: 50px;
+}
+.home{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+.about {
+    padding-left: 40px;
+}
+
+/* -------------------- GLOBAL RESET -------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* -------------------- HERO SECTION -------------------- */
+.we {
+    background-image: url(/project2/h1_hero.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 150px 20px;
+    color: white;
+    margin-top: 70px;
+}
+
+.you {
+    max-width: 600px;
+    padding: 10px 20px;
+}
+
+.grow {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.our {
+    background-color: rgb(241, 109, 109);
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 30px;
+    margin-top: 15px;
+}
+
+/* -------------------- SERVICES SECTION -------------------- */
+.color {
+    background-color: rgb(234, 233, 233);
+    padding: 40px 20px;
+}
+
+.best {
+    padding-left: 20px;
+    padding-bottom: 20px;
+    font-size: 40px;
+}
+
+.box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding-bottom: 80px;
+}
+
+.str {
+    background-color: white;
+    border-radius: 3px;
+    padding: 30px 25px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+
+.ser {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* -------------------- ABOUT SECTION -------------------- */
+.mok {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(79, 142, 238);
+    color: white;
+    padding: 20px;
+}
+
+.mokk {
+    width: 100%;
+    max-width: 500px;
+}
+
+.mar {
+    flex: 1;
+    padding: 40px 20px;
+}
+
+.sur {
+    font-size: 45px;
+}
+
+.more {
+    background-color: rgb(220, 98, 98);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 25px;
+    margin-top: 20px;
+}
+
+/* -------------------- FEATURE SECTION -------------------- */
+.img2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+.img3 {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    border: #ebecec solid;
+}
+
+.img3 img {
+    width: 100%;
+}
+
+.img-con {
+    padding: 20px;
+}
+
+.tag {
+    color: #c55;
+    font-size: 14px;
+}
+
+/* -------------------- QUOTE BOX -------------------- */
+.back {
+    background-color: rgb(22, 52, 77);
+    padding: 40px 20px;
+    border-radius: 8px;
+}
+
+.text {
+    text-align: center;
+    color: white;
+}
+
+.tex {
+    color: #c55;
+    text-align: center;
+}
+
+/* -------------------- NUMBERS -------------------- */
+.tum {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    padding: 40px 20px;
+}
+.num {
+    color: #ed8989;
+}
+
+.numb {
+    border: 2px solid black;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* -------------------- TEAM SECTION -------------------- */
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+.team-card {
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.team-card img {
+    width: 100%;
+}
+
+.info {
+    padding: 20px;
+}
+
+.info h2 {
+    margin: 10px 0;
+    font-size: 22px;
+    color: #0a335c;
+    font-weight: bold;
+}
+
+.line {
+    width: 40px;
+    height: 3px;
+    background: red;
+    margin: 6px 0;
+}
+
+.info p {
+    color: #e21313;
+    font-size: 16px;
+}
+
+/* -------------------- CTA RED BOX -------------------- */
+.are {
+    background-color: red;
+    color: white;
+    padding: 50px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-left: 500px;
+}
+
+.butu {
+    color: white;
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+}
+
+/* -------------------- BLOG SECTION -------------------- */
+.imo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 50px 20px;
+    background-color: rgb(234, 233, 233);
+}
+
+.tow {
+    background-color: rgb(215, 225, 234);
+    padding: 15px;
+    transform: translateY(-5px);
+}
+.tow:hover{
+    scale: 1.1;
+}
+
+/* -------------------- FOOTER -------------------- */
+.hello {
+    background-color: rgb(22, 52, 77);
+    padding: 40px 20px;
+    color: white;
+}
+
+.cook {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    padding-bottom: 20px;
+}
+
+.copy {
+    color: white;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.ha {
+    margin: 20px 0;
+}
+
+/* --------------------------------------------------
+   RESPONSIVE MEDIA QUERIES (MOBILE + TABLET)
+-------------------------------------------------- */
+
+/* ---------- TABLET (max-width: 992px) ---------- */
+@media (max-width: 992px) {
+    
+
+    .grow {
+        font-size: 45px;
+    }
+
+    .sur {
+        font-size: 36px;
+    }
+
+    .mar {
+        padding: 20px;
+    }
+
+    .are {
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+/* ---------- MOBILE (max-width: 768px) ---------- */
+@media (max-width: 768px) {
+    .con{
+        display: block;
+    }
+
+    .grow {
+        font-size: 35px;
+    }
+
+    .you {
+        padding: 10px;
+    }
+
+    .best {
+        font-size: 32px;
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .mokk {
+        margin: 0 auto;
+    }
+
+    .sur {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .more {
+        display: block;
+        margin: 20px auto;
+    }
+
+    .img2, .imo, .team-container {
+        padding: 20px;
+    }
+
+    .are h2 {
+        font-size: 24px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .butu {
+        margin: 0 auto;
+    }
+}
+
+/* ---------- SMALL MOBILE (max-width: 480px) ---------- */
+@media (max-width: 480px) {
+
+    .grow {
+        font-size: 28px;
+    }
+
+    .sur {
+        font-size: 26px;
+    }
+
+    .best {
+        font-size: 26px;
+    }
+
+    .numb {
+        font-size: 18px;
+    }
+}
+
+
+.transition {
+    margin: 40px;
+    transition: transform 0.5s;
+}
+
+.transform:hover {
+    scale: 1.1;
+}
+
+body {
+  height: 100vh;
+  background-image: url("yourimage.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  animation: bgMove 5s linear infinite;
+}
+
+@keyframes box {
+  from {
+    background-position: 0% 100%;   /* start from bottom */
+  }
+  str{
+    background-position: 0% 0%;     /* move to top */
+  }
+}
